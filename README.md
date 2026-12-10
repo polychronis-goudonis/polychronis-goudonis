@@ -2,12 +2,10 @@
 
 **Chemical Engineering MEng candidate · University of Western Macedonia**
 
-I build reusable AI agent skills and research workflows to organize literature, compare materials, and document how I reach a decision. I'm in my final year, specializing in Materials & Nanotechnology, and my research focuses on fuel cells and electrochemistry.
+I enjoy organizing the way teams work. I use AI to build workflows, keep track of tasks and decisions, and create clear, well-designed documents and reports that people can use. I like making it easy for teammates to pick up where someone else left off.
 
-### What I work on
+## Entropy UoWM
 
-- **AI skills and research workflows.** I write reusable instructions, templates, and examples for literature review, evidence synthesis, and technical writing.
-- **Polymer selection.** I'm planning a screening workflow based on my biomaterials coursework. The first case study will compare candidate materials for biodegradable membranes and show how the selection criteria shape the shortlist.
-- **Fuel cells and electrochemistry.** I'm an undergraduate researcher at Entropy UoWM and lead its fuel cell department, where we're developing a platinum-group-metal-free anion exchange membrane fuel cell. I previously helped fabricate and test magnesium–air cells and gas-diffusion cathodes and co-authored two conference posters.
+I'm part of Entropy UoWM, a student-led research and engineering team at the University of Western Macedonia. I lead the fuel cell department, where we work on fuel cell development and electrochemistry.
 
-I also completed an engineering internship at DESFA, where I gained experience with natural gas quality analysis, SCADA monitoring, and HSE practices.
+[Visit the Entropy UoWM website](https://entropyteam.uowm.gr/)
