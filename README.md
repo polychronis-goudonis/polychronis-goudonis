@@ -1,11 +1,13 @@
 # Polychronis Goudonis
 
-**Chemical Engineering student · Materials & Nanotechnology**
+**Chemical Engineering MEng candidate · University of Western Macedonia**
 
-I study Chemical Engineering at the University of Western Macedonia. I build AI agent skills and research workflows for organizing evidence, comparing materials, and documenting decisions so others can review and reuse the work.
+I build reusable AI agent skills and research workflows to organize literature, compare materials, and document how I reach a decision. I'm in my final year, specializing in Materials & Nanotechnology, and my research focuses on fuel cells and electrochemistry.
 
 ### What I work on
 
-- **AI agent skills and workflows.** I write reusable instructions, templates, and examples for research and technical writing.
-- **Polymer selection.** I am planning a screening workflow based on my biomaterials coursework. The first case study will compare candidates for biodegradable membranes and show how the selection criteria shape the shortlist.
-- **Electrochemistry.** I lead the fuel cell department of Entropy, a student research team developing a platinum-group-metal-free anion exchange membrane fuel cell.
+- **AI skills and research workflows.** I write reusable instructions, templates, and examples for literature review, evidence synthesis, and technical writing.
+- **Polymer selection.** I'm planning a screening workflow based on my biomaterials coursework. The first case study will compare candidate materials for biodegradable membranes and show how the selection criteria shape the shortlist.
+- **Fuel cells and electrochemistry.** I'm an undergraduate researcher at Entropy UoWM and lead its fuel cell department, where we're developing a platinum-group-metal-free anion exchange membrane fuel cell. I previously helped fabricate and test magnesium–air cells and gas-diffusion cathodes and co-authored two conference posters.
+
+I also completed an engineering internship at DESFA, where I gained experience with natural gas quality analysis, SCADA monitoring, and HSE practices.
